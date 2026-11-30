@@ -1,6 +1,6 @@
 # Ixopay & TokenEx Documentation Index
 
-> Last updated: 2026-11-23 | Total pages: 818
+> Last updated: 2026-11-30 | Total pages: 819
 
 ## Ixopay Developer Hub (237 pages)
 
@@ -409,7 +409,7 @@
 - [Pause, Continue, Retry or Cancel Schedules](docs/ixopay/manual/transactions/schedules/pause-continue-retry-cancel.md) — Transaction Scheduleshttps://documentation.ixopay.com/manual/docs/transactions/schedules  Pause, Continue, Retry or Cancel Schedules
 - [Virtual Terminal (MOTO)](docs/ixopay/manual/virtual-terminal-moto.md) — Virtual Terminal MOTO
 
-## Ixopay Modules (220 pages)
+## Ixopay Modules (221 pages)
 
 ### Modules
 - [Overview](docs/ixopay/modules/api.md) — Welcome to the IXOPAY platformhttps://www.ixopay.com modules API reference. The IXOPAY platform modules offers several APIs to process online payme...
@@ -446,6 +446,7 @@
 - [Modules](docs/ixopay/modules/index.md) — Guides, recipes, and full API reference for building with the IXOPAY platform.  Pre-made recipes Quick recipes for common payment flows so you can...
 - [Snowflake Integration](docs/ixopay/modules/payments-intelligence/data-pipelines/snowflake.md) — Data Pipelines  Snowflake Integration
 - [Unified Reports](docs/ixopay/modules/payments-intelligence/data-pipelines/unified-reports.md) — Data Pipelines  Unified Reports
+- [2C2P](docs/ixopay/modules/payments-intelligence/integrations/2c2p.md) — 2C2Phttps://2c2p.com/ is a payment service provider, part of the Ant Group, primarily serving merchants across Southeast Asia. It supports a wide r...
 - [Adyen](docs/ixopay/modules/payments-intelligence/integrations/adyen.md) — Adyen  is a leading global payment platform that provides businesses with a seamless way to accept payments online, in-app, and in-store. Known for...
 - [Amazon Payment Services](docs/ixopay/modules/payments-intelligence/integrations/amazon.md) — Amazon Payment Services
 - [Barclaycard](docs/ixopay/modules/payments-intelligence/integrations/barclaycard.md) — Barclaycard  is a UK-based payment processing provider and part of Barclays, serving hundreds of thousands of businesses across various industries....

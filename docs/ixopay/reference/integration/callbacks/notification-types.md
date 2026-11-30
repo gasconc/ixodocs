@@ -14,7 +14,7 @@ tags:
 - transaction
 source_url: https://documentation.ixopay.com/docs/reference/integration/callbacks/notification-types
 portal: ixopay-dev
-updated: '2026-11-23'
+updated: '2026-11-30'
 related: []
 ---
 
@@ -210,7 +210,7 @@ Here's an example of a chargeback notification:
 
     "reason": "Unauthorized payment",  
 
-    "chargebackDateTime": "2026-11-24T12:24:42Z"  
+    "chargebackDateTime": "2026-11-24T23:34:50Z"  
 
   }  
 
@@ -253,7 +253,7 @@ Here's an example of a chargeback reversal notification:
 
     "reason": "Chargeback reversed",  
 
-    "reversalDateTime": "2026-11-23T12:24:42Z"  
+    "reversalDateTime": "2026-11-23T23:34:50Z"  
 
   }  
 
@@ -485,7 +485,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "active",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "pan_expiry_changed"  
 
@@ -552,7 +552,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "suspended",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "suspended"  
 
@@ -735,7 +735,7 @@ Here are examples of network notifications:
 
     "reason": "Unauthorized payment",  
 
-    "chargebackDateTime": "2026-11-24T12:24:42Z"  
+    "chargebackDateTime": "2026-11-24T23:34:50Z"  
 
   }  
 
@@ -776,7 +776,7 @@ Here are examples of network notifications:
 
     "reason": "Chargeback reversed",  
 
-    "reversalDateTime": "2026-11-23T12:24:42Z"  
+    "reversalDateTime": "2026-11-23T23:34:50Z"  
 
   }  
 
@@ -963,7 +963,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "active",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "pan_expiry_changed"  
 
@@ -1030,7 +1030,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "suspended",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "suspended"  
 
@@ -1213,7 +1213,7 @@ Here are examples of network notifications:
 
     "reason": "Unauthorized payment",  
 
-    "chargebackDateTime": "2026-11-24T12:24:42Z"  
+    "chargebackDateTime": "2026-11-24T23:34:50Z"  
 
   }  
 
@@ -1254,7 +1254,7 @@ Here are examples of network notifications:
 
     "reason": "Chargeback reversed",  
 
-    "reversalDateTime": "2026-11-23T12:24:42Z"  
+    "reversalDateTime": "2026-11-23T23:34:50Z"  
 
   }  
 
@@ -1441,7 +1441,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "active",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "pan_expiry_changed"  
 
@@ -1508,7 +1508,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "suspended",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "suspended"  
 
@@ -1691,7 +1691,7 @@ Here are examples of network notifications:
 
     "reason": "Unauthorized payment",  
 
-    "chargebackDateTime": "2026-11-24T12:24:42Z"  
+    "chargebackDateTime": "2026-11-24T23:34:50Z"  
 
   }  
 
@@ -1732,7 +1732,7 @@ Here are examples of network notifications:
 
     "reason": "Chargeback reversed",  
 
-    "reversalDateTime": "2026-11-23T12:24:42Z"  
+    "reversalDateTime": "2026-11-23T23:34:50Z"  
 
   }  
 
@@ -1919,7 +1919,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "active",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "pan_expiry_changed"  
 
@@ -1986,7 +1986,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "suspended",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "suspended"  
 
@@ -2174,7 +2174,7 @@ Here are examples of network notifications:
 
     "reason": "Unauthorized payment",  
 
-    "chargebackDateTime": "2026-11-24T12:24:42Z"  
+    "chargebackDateTime": "2026-11-24T23:34:50Z"  
 
   }  
 
@@ -2215,7 +2215,7 @@ Here are examples of network notifications:
 
     "reason": "Chargeback reversed",  
 
-    "reversalDateTime": "2026-11-23T12:24:42Z"  
+    "reversalDateTime": "2026-11-23T23:34:50Z"  
 
   }  
 
@@ -2402,7 +2402,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "active",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "pan_expiry_changed"  
 
@@ -2469,7 +2469,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "suspended",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "suspended"  
 
@@ -2652,7 +2652,7 @@ Here are examples of network notifications:
 
     "reason": "Unauthorized payment",  
 
-    "chargebackDateTime": "2026-11-24T12:24:42Z"  
+    "chargebackDateTime": "2026-11-24T23:34:50Z"  
 
   }  
 
@@ -2693,7 +2693,7 @@ Here are examples of network notifications:
 
     "reason": "Chargeback reversed",  
 
-    "reversalDateTime": "2026-11-23T12:24:42Z"  
+    "reversalDateTime": "2026-11-23T23:34:50Z"  
 
   }  
 
@@ -2880,7 +2880,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "active",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "pan_expiry_changed"  
 
@@ -2947,7 +2947,7 @@ Here are examples of network notifications:
 
     "networkTokenStatus": "suspended",  
 
-    "lastNetworkTokenUpdateDate": "2026-11-23T12:24:42Z",  
+    "lastNetworkTokenUpdateDate": "2026-11-23T23:34:50Z",  
 
     "lastNetworkTokenUpdateResult": "suspended"  
 

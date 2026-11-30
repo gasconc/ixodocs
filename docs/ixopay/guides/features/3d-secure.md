@@ -14,7 +14,7 @@ tags:
 - 3ds
 source_url: https://documentation.ixopay.com/docs/guides/features/3d-secure
 portal: ixopay-dev
-updated: '2026-11-23'
+updated: '2026-11-30'
 related: []
 ---
 
@@ -160,7 +160,7 @@ During the 3-D Secure authentication process, there are several possible outcome
 
     "cardholderAuthenticationMethod": "02",  
 
-    "cardholderAuthenticationDateTime": "2026-11-23T12:24:42Z",  
+    "cardholderAuthenticationDateTime": "2026-11-23T23:34:50Z",  
 
     "challengeIndicator": "01",  
 
@@ -230,7 +230,7 @@ During the 3-D Secure authentication process, there are several possible outcome
 
     "giftCardCount": 1,  
 
-    "purchaseDate": "2026-11-23T12:24:42Z",  
+    "purchaseDate": "2026-11-23T23:34:50Z",  
 
     "transType": "01",  
 
@@ -401,7 +401,7 @@ For detailed information on testing 3-D Secure authentication, including testing
 
     "cardholderAuthenticationMethod": "02",  
 
-    "cardholderAuthenticationDateTime": "2026-11-23T12:24:42Z",  
+    "cardholderAuthenticationDateTime": "2026-11-23T23:34:50Z",  
 
     "challengeIndicator": "01",  
 
@@ -471,7 +471,7 @@ For detailed information on testing 3-D Secure authentication, including testing
 
     "giftCardCount": 1,  
 
-    "purchaseDate": "2026-11-23T12:24:42Z",  
+    "purchaseDate": "2026-11-23T23:34:50Z",  
 
     "transType": "01",  
 
@@ -612,7 +612,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "cardholderAuthenticationMethod": "02",  
 
-    "cardholderAuthenticationDateTime": "2026-11-23T12:24:42Z",  
+    "cardholderAuthenticationDateTime": "2026-11-23T23:34:50Z",  
 
     "challengeIndicator": "01",  
 
@@ -682,7 +682,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "giftCardCount": 1,  
 
-    "purchaseDate": "2026-11-23T12:24:42Z",  
+    "purchaseDate": "2026-11-23T23:34:50Z",  
 
     "transType": "01",  
 
@@ -823,7 +823,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "cardholderAuthenticationMethod": "02",  
 
-    "cardholderAuthenticationDateTime": "2026-11-23T12:24:42Z",  
+    "cardholderAuthenticationDateTime": "2026-11-23T23:34:50Z",  
 
     "challengeIndicator": "01",  
 
@@ -893,7 +893,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "giftCardCount": 1,  
 
-    "purchaseDate": "2026-11-23T12:24:42Z",  
+    "purchaseDate": "2026-11-23T23:34:50Z",  
 
     "transType": "01",  
 
@@ -1040,7 +1040,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "cardholderAuthenticationMethod": "02",  
 
-    "cardholderAuthenticationDateTime": "2026-11-23T12:24:42Z",  
+    "cardholderAuthenticationDateTime": "2026-11-23T23:34:50Z",  
 
     "challengeIndicator": "01",  
 
@@ -1110,7 +1110,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "giftCardCount": 1,  
 
-    "purchaseDate": "2026-11-23T12:24:42Z",  
+    "purchaseDate": "2026-11-23T23:34:50Z",  
 
     "transType": "01",  
 
@@ -1251,7 +1251,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "cardholderAuthenticationMethod": "02",  
 
-    "cardholderAuthenticationDateTime": "2026-11-23T12:24:42Z",  
+    "cardholderAuthenticationDateTime": "2026-11-23T23:34:50Z",  
 
     "challengeIndicator": "01",  
 
@@ -1321,7 +1321,7 @@ window.location.href = "https://gateway.ixopay.com/redirect/d94c0d72f3a36e21f16e
 
     "giftCardCount": 1,  
 
-    "purchaseDate": "2026-11-23T12:24:42Z",  
+    "purchaseDate": "2026-11-23T23:34:50Z",  
 
     "transType": "01",  
 

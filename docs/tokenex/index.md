@@ -10,7 +10,7 @@ tags:
 - ixopay
 source_url: ''
 portal: tokenex
-updated: '2026-11-23'
+updated: '2026-11-30'
 related: []
 ---
 

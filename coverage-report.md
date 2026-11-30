@@ -1,6 +1,6 @@
 # Coverage Audit Report
 
-_Generated at 2026-11-23T18:02:13+00:00_
+_Generated at 2026-11-30T19:02:46+00:00_
 
 **360 missing** · **3 stale** across 3 source(s).
 
@@ -11,7 +11,7 @@ Legend:
 ## ixopay-docs
 _Ixopay Developer Hub, User Manual, and Modules (all under documentation.ixopay.com)._
 
-- Published: **964** · Indexed: **610** · Missing: **354** · Stale: **2**
+- Published: **965** · Indexed: **611** · Missing: **354** · Stale: **2**
 
 ### Missing (published but not indexed)
 

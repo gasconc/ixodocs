@@ -14,7 +14,7 @@ tags:
 - api
 source_url: https://documentation.ixopay.com/docs/reference/features/customer-profiles
 portal: ixopay-dev
-updated: '2026-11-23'
+updated: '2026-11-30'
 related: []
 ---
 
@@ -208,7 +208,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-11-23 12:24:42",  
+      "createdAt": "2031-11-23 23:34:50",  
 
       "method": "card",  
 
@@ -652,7 +652,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-11-23 12:24:42",  
+      "createdAt": "2031-11-23 23:34:50",  
 
       "method": "card",  
 
@@ -1024,7 +1024,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-11-23 12:24:42",  
+      "createdAt": "2031-11-23 23:34:50",  
 
       "method": "card",  
 
@@ -1396,7 +1396,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-11-23 12:24:42",  
+      "createdAt": "2031-11-23 23:34:50",  
 
       "method": "card",  
 
@@ -1779,7 +1779,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-11-23 12:24:42",  
+      "createdAt": "2031-11-23 23:34:50",  
 
       "method": "card",  
 
@@ -2151,7 +2151,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-11-23 12:24:42",  
+      "createdAt": "2031-11-23 23:34:50",  
 
       "method": "card",  
 

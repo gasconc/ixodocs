@@ -16,7 +16,7 @@ tags:
 - authorization
 source_url: https://documentation.ixopay.com/docs/reference/features/pay-by-link
 portal: ixopay-dev
-updated: '2026-11-23'
+updated: '2026-11-30'
 related: []
 ---
 
@@ -140,13 +140,13 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
     "cancelUrl": "https://gateway.ixopay.com/api/v3/payByLink/d94c0d72f3a36e21f16e/cancel",  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00",  
+    "expiresAt": "2026-11-23T23:34:50+00:00",  
 
   }  
 
@@ -194,7 +194,7 @@ To receive callbacks for transactions in the `pending` state, you need to enable
 
     "sendViaEmail": false,  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00"  
+    "expiresAt": "2026-11-23T23:34:50+00:00"  
 
   }  
 
@@ -285,7 +285,7 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
@@ -415,13 +415,13 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
     "cancelUrl": "https://gateway.ixopay.com/api/v3/payByLink/d94c0d72f3a36e21f16e/cancel",  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00",  
+    "expiresAt": "2026-11-23T23:34:50+00:00",  
 
   }  
 
@@ -468,7 +468,7 @@ Content-Type: application/json
 
     "sendViaEmail": false,  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00"  
+    "expiresAt": "2026-11-23T23:34:50+00:00"  
 
   }  
 
@@ -532,7 +532,7 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
@@ -661,13 +661,13 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
     "cancelUrl": "https://gateway.ixopay.com/api/v3/payByLink/d94c0d72f3a36e21f16e/cancel",  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00",  
+    "expiresAt": "2026-11-23T23:34:50+00:00",  
 
   }  
 
@@ -714,7 +714,7 @@ Content-Type: application/json
 
     "sendViaEmail": false,  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00"  
+    "expiresAt": "2026-11-23T23:34:50+00:00"  
 
   }  
 
@@ -778,7 +778,7 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
@@ -907,13 +907,13 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
     "cancelUrl": "https://gateway.ixopay.com/api/v3/payByLink/d94c0d72f3a36e21f16e/cancel",  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00",  
+    "expiresAt": "2026-11-23T23:34:50+00:00",  
 
   }  
 
@@ -960,7 +960,7 @@ Content-Type: application/json
 
     "sendViaEmail": false,  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00"  
+    "expiresAt": "2026-11-23T23:34:50+00:00"  
 
   }  
 
@@ -1024,7 +1024,7 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
@@ -1160,13 +1160,13 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
     "cancelUrl": "https://gateway.ixopay.com/api/v3/payByLink/d94c0d72f3a36e21f16e/cancel",  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00",  
+    "expiresAt": "2026-11-23T23:34:50+00:00",  
 
   }  
 
@@ -1213,7 +1213,7 @@ Content-Type: application/json
 
     "sendViaEmail": false,  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00"  
+    "expiresAt": "2026-11-23T23:34:50+00:00"  
 
   }  
 
@@ -1277,7 +1277,7 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
@@ -1406,13 +1406,13 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
     "cancelUrl": "https://gateway.ixopay.com/api/v3/payByLink/d94c0d72f3a36e21f16e/cancel",  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00",  
+    "expiresAt": "2026-11-23T23:34:50+00:00",  
 
   }  
 
@@ -1459,7 +1459,7 @@ Content-Type: application/json
 
     "sendViaEmail": false,  
 
-    "expiresAt": "2026-11-23T12:24:42+00:00"  
+    "expiresAt": "2026-11-23T23:34:50+00:00"  
 
   }  
 
@@ -1523,7 +1523,7 @@ Content-Type: application/json
 
   "paymentMethod": "Creditcard",  
 
-  "expiresAt": "2026-11-23 12:24:42 UTC",  
+  "expiresAt": "2026-11-23 23:34:50 UTC",  
 
   "payByLinkData": {  
 
