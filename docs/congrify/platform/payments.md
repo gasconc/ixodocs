@@ -16,7 +16,7 @@ tags:
 - pre-chargebacks-alertshttps-docs-congrify-com-fintech-payments-pre-chargebacks-alerts
 source_url: ''
 portal: congrify
-updated: '2026-11-30'
+updated: '2026-12-01'
 related: []
 ---
 

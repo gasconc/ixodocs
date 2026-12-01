@@ -1,6 +1,6 @@
 # Ixopay & TokenEx Documentation Index
 
-> Last updated: 2026-11-30 | Total pages: 819
+> Last updated: 2026-12-01 | Total pages: 819
 
 ## Ixopay Developer Hub (237 pages)
 

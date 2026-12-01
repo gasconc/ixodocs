@@ -14,7 +14,7 @@ tags:
 - psp
 source_url: https://documentation.ixopay.com/api/transaction/status-by-merchant-transaction-id
 portal: ixopay-dev
-updated: '2026-11-30'
+updated: '2026-12-01'
 related: []
 ---
 

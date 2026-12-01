@@ -14,7 +14,7 @@ tags:
 - capture
 source_url: https://documentation.ixopay.com/docs/guides/payments/refunds
 portal: ixopay-dev
-updated: '2026-11-30'
+updated: '2026-12-01'
 related: []
 ---
 

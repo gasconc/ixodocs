@@ -7,7 +7,7 @@ tags:
 - gateway
 source_url: https://documentation.ixopay.com/modules/docs/tokenex/select-a-tgapi-endpoint-1
 portal: tokenex
-updated: '2026-11-30'
+updated: '2026-12-01'
 related: []
 ---
 

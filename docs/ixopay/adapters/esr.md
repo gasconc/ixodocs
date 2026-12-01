@@ -10,7 +10,7 @@ tags:
 - gateway
 source_url: https://documentation.ixopay.com/adapters/esr
 portal: ixopay-dev
-updated: '2026-11-30'
+updated: '2026-12-01'
 related: []
 ---
 
