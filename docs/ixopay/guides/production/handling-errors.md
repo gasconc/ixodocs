@@ -14,7 +14,7 @@ tags:
 - merchant
 source_url: https://documentation.ixopay.com/docs/guides/production/handling-errors
 portal: ixopay-dev
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 
@@ -110,7 +110,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -187,7 +187,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -276,7 +276,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -409,7 +409,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -479,7 +479,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -556,7 +556,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -682,7 +682,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -752,7 +752,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -829,7 +829,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -957,7 +957,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1027,7 +1027,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1104,7 +1104,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1236,7 +1236,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1306,7 +1306,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1383,7 +1383,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1509,7 +1509,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1579,7 +1579,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 
@@ -1656,7 +1656,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "ERROR",  
 

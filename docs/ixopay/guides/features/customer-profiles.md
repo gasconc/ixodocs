@@ -14,7 +14,7 @@ tags:
 - api
 source_url: https://documentation.ixopay.com/docs/guides/features/customer-profiles
 portal: ixopay-dev
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 
@@ -347,7 +347,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -840,7 +840,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-01 14:42:19",  
+      "createdAt": "2031-12-04 09:02:36",  
 
       "method": "card",  
 
@@ -1598,7 +1598,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -2074,7 +2074,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-01 14:42:19",  
+      "createdAt": "2031-12-04 09:02:36",  
 
       "method": "card",  
 
@@ -2824,7 +2824,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -3300,7 +3300,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-01 14:42:19",  
+      "createdAt": "2031-12-04 09:02:36",  
 
       "method": "card",  
 
@@ -4050,7 +4050,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -4526,7 +4526,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-01 14:42:19",  
+      "createdAt": "2031-12-04 09:02:36",  
 
       "method": "card",  
 
@@ -5284,7 +5284,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -5760,7 +5760,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-01 14:42:19",  
+      "createdAt": "2031-12-04 09:02:36",  
 
       "method": "card",  
 
@@ -6510,7 +6510,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261130-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -6986,7 +6986,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-01 14:42:19",  
+      "createdAt": "2031-12-04 09:02:36",  
 
       "method": "card",  
 

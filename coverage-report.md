@@ -1,8 +1,8 @@
 # Coverage Audit Report
 
-_Generated at 2026-11-30T19:02:46+00:00_
+_Generated at 2026-12-07T19:07:01+00:00_
 
-**360 missing** · **3 stale** across 3 source(s).
+**361 missing** · **3 stale** across 3 source(s).
 
 Legend:
 - **Missing**: URL is published upstream but absent from `docs_manifest.json` (scraping gap).
@@ -11,7 +11,7 @@ Legend:
 ## ixopay-docs
 _Ixopay Developer Hub, User Manual, and Modules (all under documentation.ixopay.com)._
 
-- Published: **965** · Indexed: **611** · Missing: **354** · Stale: **2**
+- Published: **1010** · Indexed: **655** · Missing: **355** · Stale: **2**
 
 ### Missing (published but not indexed)
 
@@ -331,13 +331,17 @@ _Ixopay Developer Hub, User Manual, and Modules (all under documentation.ixopay.
 - https://documentation.ixopay.com/manual/adapters/zaincash
 - https://documentation.ixopay.com/manual/adapters/zip
 - https://documentation.ixopay.com/manual/adapters/zonavirtual
+- https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/fiserv
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/iyzico
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/paypal
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/paysafecard
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/payu
+- https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/peachpayments
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/satispay
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/solidgate
+- https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/straight2bank
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/stripe
+- https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/sumup
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/tokenex
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/usio
 - https://documentation.ixopay.com/modules/docs/payments-intelligence/integrations/worldline
@@ -350,7 +354,6 @@ _Ixopay Developer Hub, User Manual, and Modules (all under documentation.ixopay.
 - https://documentation.ixopay.com/modules/docs/tokenex/au-response-messages
 - https://documentation.ixopay.com/modules/docs/tokenex/au_overview
 - https://documentation.ixopay.com/modules/docs/tokenex/batch-file-examples
-- https://documentation.ixopay.com/modules/docs/tokenex/batch-overview
 - https://documentation.ixopay.com/modules/docs/tokenex/batch-processing-public-pgp-keys
 - https://documentation.ixopay.com/modules/docs/tokenex/bbe-jsfiddle-example
 - https://documentation.ixopay.com/modules/docs/tokenex/bbe-netfiddle-example-with-padding
@@ -366,8 +369,6 @@ _Ixopay Developer Hub, User Manual, and Modules (all under documentation.ixopay.
 - https://documentation.ixopay.com/modules/docs/tokenex/tokenex-api-v2-documentation
 - https://documentation.ixopay.com/modules/docs/tokenex/tokenization-examples
 - https://documentation.ixopay.com/modules/docs/tokenex/tokenization-integration
-- https://documentation.ixopay.com/modules/docs/tokenex/tokenize-with-cvv
-- https://documentation.ixopay.com/modules/docs/tokenex/validating-the-token-hmac
 - https://documentation.ixopay.com/releases
 
 ### Stale (indexed but no longer published)

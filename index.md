@@ -1,6 +1,6 @@
 # Ixopay & TokenEx Documentation Index
 
-> Last updated: 2026-12-01 | Total pages: 819
+> Last updated: 2026-12-07 | Total pages: 865
 
 ## Ixopay Developer Hub (237 pages)
 
@@ -409,10 +409,26 @@
 - [Pause, Continue, Retry or Cancel Schedules](docs/ixopay/manual/transactions/schedules/pause-continue-retry-cancel.md) — Transaction Scheduleshttps://documentation.ixopay.com/manual/docs/transactions/schedules  Pause, Continue, Retry or Cancel Schedules
 - [Virtual Terminal (MOTO)](docs/ixopay/manual/virtual-terminal-moto.md) — Virtual Terminal MOTO
 
-## Ixopay Modules (221 pages)
+## Ixopay Modules (267 pages)
 
 ### Modules
 - [Overview](docs/ixopay/modules/api.md) — Welcome to the IXOPAY platformhttps://www.ixopay.com modules API reference. The IXOPAY platform modules offers several APIs to process online payme...
+- [API Reference](docs/ixopay/modules/api/payment-agent/api-reference.md) — Payment Agent  API reference
+- [Audit proof bundle for a transaction](docs/ixopay/modules/api/payment-agent/audit-proof-bundle-for-a-transaction.md) — Payment Agent  Payment Agent API  Audit proof bundle for a transaction
+- [Audit](docs/ixopay/modules/api/payment-agent/audit.md) — Payment Agent  Payment Agent API
+- [Complete a hosted-iFrame (UT) checkout](docs/ixopay/modules/api/payment-agent/complete-a-hosted-i-frame-ut-checkout.md) — Payment Agent  Payment Agent API  Complete a hosted-iFrame UT checkout
+- [Discovery manifest](docs/ixopay/modules/api/payment-agent/discovery-manifest.md) — Payment Agent  Payment Agent API  Discovery manifest
+- [Discovery](docs/ixopay/modules/api/payment-agent/discovery.md) — Payment Agent  Payment Agent API
+- [Record a full or partial refund in the gateway ledger](docs/ixopay/modules/api/payment-agent/execute-full-or-partial-refund-against-a-settled-transaction.md) — Payment Agent  Payment Agent API  Record a full or partial refund in the gateway ledger
+- [IXOPAY Payment Agent API](docs/ixopay/modules/api/payment-agent/ixopay-payment-agent-api.md) — Payment Agent  Payment Agent API
+- [Readiness probe with database health check (aliases /api/health, /readyz)](docs/ixopay/modules/api/payment-agent/liveness-probe-aliases-api-health-livez-readyz.md) — Payment Agent  Payment Agent API  Readiness probe with database health check aliases /api/health, /readyz
+- [Lock a cart and obtain its Invoice Hash](docs/ixopay/modules/api/payment-agent/lock-a-cart-and-obtain-its-invoice-hash.md) — Payment Agent  Payment Agent API  Lock a cart and obtain its Invoice Hash
+- [Payments](docs/ixopay/modules/api/payment-agent/payments.md) — Payment Agent  Payment Agent API
+- [Process liveness probe without database ping (alias /livez)](docs/ixopay/modules/api/payment-agent/process-liveness-probe-without-database-ping-alias-livez.md) — Payment Agent  Payment Agent API  Process liveness probe without database ping alias /livez
+- [Public signing keys](docs/ixopay/modules/api/payment-agent/public-signing-keys.md) — Payment Agent  Payment Agent API  Public signing keys
+- [Resolve a FIDO2 step-up challenge](docs/ixopay/modules/api/payment-agent/resolve-a-fido-2-step-up-challenge.md) — Payment Agent  Payment Agent API  Resolve a FIDO2 step-up challenge
+- [Split-mandate submission (preview)](docs/ixopay/modules/api/payment-agent/split-mandate-submission-preview.md) — Payment Agent  Payment Agent API  Split-mandate submission preview
+- [Verify a signed mandate against the cart and hand off to the vault](docs/ixopay/modules/api/payment-agent/verify-a-signed-mandate-against-the-cart-and-hand-off-to-the-vault.md) — Payment Agent  Payment Agent API  Verify a signed mandate against the cart and hand off to the vault
 - [About the Echo API](docs/ixopay/modules/api/tokenex-echo/echo-api.md) — TokenEx Echo  About the Echo API
 - [Response Simulation](docs/ixopay/modules/api/tokenex-echo/response-simulation.md) — TokenEx Echo  Response Simulation
 - [Account Updater](docs/ixopay/modules/api/tokenex/account-updater.md) — TokenEx API v2  Account Updater
@@ -444,11 +460,36 @@
 - [ValidateToken](docs/ixopay/modules/api/tokenex/token-servicesv-2-validatetoken.md) — TokenEx API v2  Token Serviceshttps://documentation.ixopay.com/modules/api/tokenex/token-services
 - [TokenEx API v2](docs/ixopay/modules/api/tokenex/tokenex-api-v-2.md) — TokenEx API v2
 - [Modules](docs/ixopay/modules/index.md) — Guides, recipes, and full API reference for building with the IXOPAY platform.  Pre-made recipes Quick recipes for common payment flows so you can...
+- [Glossary](docs/ixopay/modules/payment-agent/appendix/glossary.md) — | Term  | Meaning  | | --- | --- | | Agent  | Software that shops and pays on behalf of a person. | | Agent ID  | The identifier your agent sends i...
+- [Hookup Guide: Connect to the IXOPAY Payment Agent in Fewer Than 10 Steps](docs/ixopay/modules/payment-agent/getting-started/hookup-guide.md) — Getting started  Hookup guide
+- [Overview & Concepts](docs/ixopay/modules/payment-agent/getting-started/overview.md) — Getting started
+- [Quickstart: Submit a Sandbox Card Checkout with the TokenEx iFrame](docs/ixopay/modules/payment-agent/getting-started/quickstart.md) — Getting started
+- [Agent Developer Guide](docs/ixopay/modules/payment-agent/integration/agent-developer-guide.md) — Agent developer guide
+- [Integration Guide: How to Hook Up the IXOPAY Payment Agent](docs/ixopay/modules/payment-agent/integration/integration-guide.md) — Integration guide
+- [Refunds & Disputes](docs/ixopay/modules/payment-agent/integration/refunds-and-disputes.md) — Refunds and disputes
+- [Webhooks](docs/ixopay/modules/payment-agent/integration/webhooks.md) — The IXOPAYhttps://www.ixopay.com Payment Agent notifies a merchant endpoint of payment events with signed HTTPS POST requests. Webhook setup Regist...
+- [Payment Agent Recipes](docs/ixopay/modules/payment-agent/recipes.md) — Payment Agent recipes
+- [Verify a locked cart](docs/ixopay/modules/payment-agent/recipes/anti-tampering.md) — Verify a locked cart
+- [Build a TokenEx iFrame checkout](docs/ixopay/modules/payment-agent/recipes/merchant-checkout.md) — Build a TokenEx iFrame checkout
+- [Submit a Visa TAP payment](docs/ixopay/modules/payment-agent/recipes/safe-buyer-agent.md) — Submit a Visa TAP payment
+- [Account Configuration](docs/ixopay/modules/payment-agent/reference/configuration-reference.md) — Account configuration
+- [WebMCP Tools Reference](docs/ixopay/modules/payment-agent/reference/webmcp-tools-reference.md) — WebMCP tools
+- [Security & PCI](docs/ixopay/modules/payment-agent/security-and-compliance/security-and-pci.md) — Security and compliance  Security and PCI
+- [Errors & Troubleshooting](docs/ixopay/modules/payment-agent/support/errors-and-troubleshooting.md) — Errors and troubleshooting
+- [Frequently Asked Questions](docs/ixopay/modules/payment-agent/support/faq.md) — What is theIXOPAYhttps://www.ixopay.com Payment Agent? A machine-to-machine payment gateway that lets AI shopping agents pay merchants safely. It l...
+- [Logging and Support](docs/ixopay/modules/payment-agent/support/logging-and-support.md) — Logging and support
+- [Release Notes & Operational Considerations](docs/ixopay/modules/payment-agent/support/release-notes.md) — Release notes
+- [Versioning & Compatibility](docs/ixopay/modules/payment-agent/support/versioning-and-compatibility.md) — The Payment Agent reports its version at GET /health version, plus buildSha. The documentation in this folder matches the version named in the Rele...
+- [Developer Console Guide](docs/ixopay/modules/payment-agent/testing-and-go-live/developer-console.md) — Testing and go-live  Developer console
+- [Go-Live Checklist](docs/ixopay/modules/payment-agent/testing-and-go-live/go-live-checklist.md) — Testing and go-live  Go-live checklist
+- [Sandbox & Testing Guide](docs/ixopay/modules/payment-agent/testing-and-go-live/sandbox-and-testing.md) — Testing and go-live  Sandbox and testing
+- [Welcome](docs/ixopay/modules/payment-agent/welcome.md) — Getting started
 - [Snowflake Integration](docs/ixopay/modules/payments-intelligence/data-pipelines/snowflake.md) — Data Pipelines  Snowflake Integration
 - [Unified Reports](docs/ixopay/modules/payments-intelligence/data-pipelines/unified-reports.md) — Data Pipelines  Unified Reports
 - [2C2P](docs/ixopay/modules/payments-intelligence/integrations/2c2p.md) — 2C2Phttps://2c2p.com/ is a payment service provider, part of the Ant Group, primarily serving merchants across Southeast Asia. It supports a wide r...
 - [Adyen](docs/ixopay/modules/payments-intelligence/integrations/adyen.md) — Adyen  is a leading global payment platform that provides businesses with a seamless way to accept payments online, in-app, and in-store. Known for...
 - [Amazon Payment Services](docs/ixopay/modules/payments-intelligence/integrations/amazon.md) — Amazon Payment Services
+- [Bank of America](docs/ixopay/modules/payments-intelligence/integrations/bankofamerica.md) — Bank of America
 - [Barclaycard](docs/ixopay/modules/payments-intelligence/integrations/barclaycard.md) — Barclaycard  is a UK-based payment processing provider and part of Barclays, serving hundreds of thousands of businesses across various industries....
 - [Braintree](docs/ixopay/modules/payments-intelligence/integrations/braintree.md) — Braintree  is a full-stack payment platform that simplifies online and mobile payments for businesses. Acquired by PayPal in 2013, Braintree enable...
 - [Chargebee](docs/ixopay/modules/payments-intelligence/integrations/chargebee.md) — Chargebee  is a subscription management and recurring billing platform that helps businesses automate invoicing, payments, and revenue operations....
@@ -489,6 +530,7 @@
 - [API v1 Authentication](docs/ixopay/modules/tokenex/authentication.md) — TokenEx API v1  API v1 Authentication
 - [Authentications](docs/ixopay/modules/tokenex/authentications.md) — 3-D Secure Authentication  3DS Overviewhttps://documentation.ixopay.com/modules/docs/tokenex/3ds
 - [Autocomplete](docs/ixopay/modules/tokenex/autocomplete.md) — TokenEx iFrame  Creating the iFramehttps://documentation.ixopay.com/modules/docs/tokenex/creating-the-iframe
+- [Batch Tokenization Overview](docs/ixopay/modules/tokenex/batch-overview.md) — Batch tokenization  Batch Tokenization Overview
 - [BIN Lookup Guide](docs/ixopay/modules/tokenex/bin-lookup-overview.md) — BIN Lookup  BIN Lookup Guide
 - [Overview of BBE](docs/ixopay/modules/tokenex/browser-based-encryption-1.md) — Browser based encryption BBE  Overview of BBE
 - [Building the Configuration Object](docs/ixopay/modules/tokenex/building-the-configuration-object.md) — TokenEx iFrame  Creating the iFramehttps://documentation.ixopay.com/modules/docs/tokenex/creating-the-iframe  Building the Configuration Object
@@ -614,7 +656,10 @@
 - [TokenEx Platform Overview](docs/ixopay/modules/tokenex/tokenex-overview.md) — Getting started  TokenEx Platform Overview
 - [TokenEx Public Keys](docs/ixopay/modules/tokenex/tokenex-public-keys.md) — TokenEx Public Keys
 - [Tokenization](docs/ixopay/modules/tokenex/tokenization.md) — Transparent Gateway API v1
+- [Tokenize](docs/ixopay/modules/tokenex/tokenize-1.md) — Mobile Solutions
 - [Tokenize](docs/ixopay/modules/tokenex/tokenize-7.md) — Network tokenization  Network Tokenization APIhttps://documentation.ixopay.com/modules/docs/tokenex/network-token-services
+- [Tokenize CVV](docs/ixopay/modules/tokenex/tokenize-cvv.md) — Mobile Solutions  Tokenize CVV
+- [Tokenize With CVV](docs/ixopay/modules/tokenex/tokenize-with-cvv.md) — Mobile Solutions  Tokenize With CVV
 - [Tokenize](docs/ixopay/modules/tokenex/tokenize.md) — TokenEx API v1  Token Services APIhttps://documentation.ixopay.com/modules/docs/tokenex/token-services-api
 - [TokenizeFromEncryptedValues](docs/ixopay/modules/tokenex/tokenizefromencryptedvalue-pci.md) — TokenEx API v1  PCI Token Serviceshttps://documentation.ixopay.com/modules/docs/tokenex/pci-token-services-api
 - [TokenizeFromEncryptedValue](docs/ixopay/modules/tokenex/tokenizefromencryptedvalue.md) — TokenEx API v1  Token Services APIhttps://documentation.ixopay.com/modules/docs/tokenex/token-services-api
@@ -629,6 +674,7 @@
 - [Using Custom Data Types](docs/ixopay/modules/tokenex/using-custom-data-types.md) — TokenEx iFrame  Using Custom Data Types
 - [Using the iFrame](docs/ixopay/modules/tokenex/using-the-iframe.md) — TokenEx iFrame  Using the iFrame
 - [ValidateToken](docs/ixopay/modules/tokenex/validate-token.md) — TokenEx API v1  Token Services APIhttps://documentation.ixopay.com/modules/docs/tokenex/token-services-api
+- [Validating the Token HMAC](docs/ixopay/modules/tokenex/validating-the-token-hmac.md) — Mobile Solutions  Validating the Token HMAC
 - [Vault API Key & Permission Management](docs/ixopay/modules/tokenex/vault-api-key-permissions.md) — Reseller API  Vault API Key & Permission Management
 - [Vault Management](docs/ixopay/modules/tokenex/vault-management.md) — Reseller API  Vault Management
 - [Welcome!](docs/ixopay/modules/tokenex/welcome.md) — Getting started

@@ -15,7 +15,7 @@ tags:
 - api
 source_url: https://documentation.ixopay.com/docs/guides/production/additional-security
 portal: ixopay-dev
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 
@@ -600,18 +600,18 @@ HTTP method
 Content-Type header
 `application/json; charset=utf-8`
 Date header
-`Tue, 01 Dec 2026 22:08:13 GMT`
+`Mon, 07 Dec 2026 18:57:48 GMT`
 Request URI
 `/api/v3/transaction/YOUR-API-KEY-HERE/debit`
 Hash HMAC Input
 Based on your input, _note the line breaks_.
-`POSTcf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3eapplication/json; charset=utf-8Tue, 01 Dec 2026 22:08:13 GMT/api/v3/transaction/YOUR-API-KEY-HERE/debit`
+`POSTcf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3eapplication/json; charset=utf-8Mon, 07 Dec 2026 18:57:48 GMT/api/v3/transaction/YOUR-API-KEY-HERE/debit`
 Expected signature
 Data is hashed using _HMAC-SHA512_ , and the resulting binary encoded using _Base64_.
-`Ut4P42RiVlUF6BQvjhWjCuJBZYOK7na/7ooyC1RPSQzdjFekT1WE5nMBmILX/7BYWXlpYPGxRGBvk+WHD8qK/g==`
+`VbY4IwEN+FGQ0CkGT1+kXIAphdd5Gg7o8XZMxE+WKJ8LQZqpyF1GF2Usr/+gqLLE2B7A/QFOGX1io/HXh7fisw==`
 Expected headers
-`X-Signature: **Ut4P42RiVlUF6BQvjhWjCuJBZYOK7na/7ooyC1RPSQzdjFekT1WE5nMBmILX/7BYWXlpYPGxRGBvk+WHD8qK/g==**  
-Date: Tue, 01 Dec 2026 22:08:13 GMT  
+`X-Signature: **VbY4IwEN+FGQ0CkGT1+kXIAphdd5Gg7o8XZMxE+WKJ8LQZqpyF1GF2Usr/+gqLLE2B7A/QFOGX1io/HXh7fisw==**  
+Date: Mon, 07 Dec 2026 18:57:48 GMT  
 Content-Type: application/json; charset=utf-8`
 Fix the errors, in order for the signature output to be shown!
 ```

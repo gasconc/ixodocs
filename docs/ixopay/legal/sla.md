@@ -7,7 +7,7 @@ tags:
 - ixopay
 source_url: https://www.ixopay.com/legal/sla
 portal: ixopay-legal
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 

@@ -14,7 +14,7 @@ tags:
 - ixopay
 source_url: https://documentation.ixopay.com/manual/docs/tokenization/customer-profiles
 portal: ixopay-manual
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 
@@ -125,7 +125,7 @@ Credit Card
 
     number => xxxxxxxxxxxx1111  
 
-    expiryDate => 11/2031  
+    expiryDate => 12/2031  
 
     firstSix => 411111  
 
@@ -1768,7 +1768,7 @@ Customer Profile data can be requested before transaction processing using the [
 
     number => xxxxxxxxxxxx1111  
 
-    expiryDate => 11/2031  
+    expiryDate => 12/2031  
 
     firstSix => 411111  
 
@@ -3400,7 +3400,7 @@ Customer Profile data can be requested before transaction processing using the [
 
     number => xxxxxxxxxxxx1111  
 
-    expiryDate => 11/2031  
+    expiryDate => 12/2031  
 
     firstSix => 411111  
 
@@ -5037,7 +5037,7 @@ Customer Profile data can be requested before transaction processing using the [
 
     number => xxxxxxxxxxxx1111  
 
-    expiryDate => 11/2031  
+    expiryDate => 12/2031  
 
     firstSix => 411111  
 
@@ -6680,7 +6680,7 @@ Customer Profile data can be requested before transaction processing using the [
 
     number => xxxxxxxxxxxx1111  
 
-    expiryDate => 11/2031  
+    expiryDate => 12/2031  
 
     firstSix => 411111  
 
@@ -8312,7 +8312,7 @@ Customer Profile data can be requested before transaction processing using the [
 
     number => xxxxxxxxxxxx1111  
 
-    expiryDate => 11/2031  
+    expiryDate => 12/2031  
 
     firstSix => 411111  
 

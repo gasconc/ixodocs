@@ -13,7 +13,7 @@ tags:
 - observability
 source_url: https://documentation.ixopay.com/manual/
 portal: ixopay-manual
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 
@@ -31,7 +31,8 @@ Operating guides for admins and merchants using the IXOPAY platform.
   * [__Adapters Configure payment adapters and provider-specific settings for IXOPAY.›](https://documentation.ixopay.com/manual/adapters/simulator)
 
 ### [Modules Docs](https://documentation.ixopay.com/modules/)
-Module-specific docs and API tooling for TokenEx, Payments Intelligence, and other integrations.
+Module-specific docs and API tooling for TokenEx, Payments Intelligence, Payment Agent, and other integrations.
   * [{}TokenEx documentationGuides and reference for TokenEx integration.›](https://documentation.ixopay.com/modules/docs/tokenex/welcome)
   * [Payments IntelligenceAI-powered payments observability, analytics, and alerting.›](https://documentation.ixopay.com/modules/docs/payments-intelligence/platform/payments)
-  * [__API explorer Explore TokenEx endpoints and try requests in the browser.›](https://documentation.ixopay.com/modules/api)
+  * [__Payment Agent Accept payments from shoppers and AI shopping agents with locked carts and hosted card entry.›](https://documentation.ixopay.com/modules/docs/payment-agent/welcome)
+  * [__API explorer Explore TokenEx and Payment Agent endpoints.›](https://documentation.ixopay.com/modules/api)

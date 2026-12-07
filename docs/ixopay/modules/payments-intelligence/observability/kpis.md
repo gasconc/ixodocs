@@ -15,7 +15,7 @@ tags:
 - refund
 source_url: https://documentation.ixopay.com/modules/docs/payments-intelligence/observability/kpis
 portal: ixopay-modules
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 

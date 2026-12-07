@@ -17,7 +17,7 @@ tags:
 - transaction
 source_url: https://documentation.ixopay.com/manual/docs/post-processing/reconciliation
 portal: ixopay-manual
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 

@@ -14,7 +14,7 @@ tags:
 - 3ds
 source_url: https://documentation.ixopay.com/modules/docs/payments-intelligence/observability/anomaly-detection
 portal: ixopay-modules
-updated: '2026-12-01'
+updated: '2026-12-07'
 related: []
 ---
 
