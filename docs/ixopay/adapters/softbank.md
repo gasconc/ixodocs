@@ -16,7 +16,7 @@ tags:
 - transaction
 source_url: https://documentation.ixopay.com/adapters/softbank
 portal: ixopay-dev
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

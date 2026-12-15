@@ -9,7 +9,7 @@ tags:
 - dashboard
 source_url: https://documentation.ixopay.com/manual/docs/administrative-tools
 portal: ixopay-manual
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

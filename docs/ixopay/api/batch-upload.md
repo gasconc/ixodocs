@@ -14,15 +14,13 @@ tags:
 - debit-https-documentation-ixopay-com-api-batch-upload-debit-direct-link-debit
 source_url: https://documentation.ixopay.com/api/batch-upload
 portal: ixopay-dev
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 
 * Batch Upload API
 
 # Batch Upload API — v2
-Beta
-This API is currently in BETA and is provided on an "as is" and "as available" basis. During this phase, functionality may change without prior notice, and users may encounter bugs, errors, or incomplete features. We appreciate your feedback and understanding as we continue to improve the API.
 Upgrade notice
 This documentation is for the newly released Batch Upload API v2. Batch Upload API v2 introduces structured JSON result files, processing modes, and improved status responses.
 If you're currently using the legacy Batch Upload API v1 endpoint please review the [Deprecation Notice](https://documentation.ixopay.com/api/batch-upload/legacy-v1)!

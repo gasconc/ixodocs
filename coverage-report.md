@@ -1,8 +1,8 @@
 # Coverage Audit Report
 
-_Generated at 2026-12-07T19:07:01+00:00_
+_Generated at 2026-12-15T01:24:48+00:00_
 
-**361 missing** · **3 stale** across 3 source(s).
+**352 missing** · **3 stale** across 3 source(s).
 
 Legend:
 - **Missing**: URL is published upstream but absent from `docs_manifest.json` (scraping gap).
@@ -11,19 +11,10 @@ Legend:
 ## ixopay-docs
 _Ixopay Developer Hub, User Manual, and Modules (all under documentation.ixopay.com)._
 
-- Published: **1010** · Indexed: **655** · Missing: **355** · Stale: **2**
+- Published: **1011** · Indexed: **665** · Missing: **346** · Stale: **2**
 
 ### Missing (published but not indexed)
 
-- https://documentation.ixopay.com/adapters/2c2p
-- https://documentation.ixopay.com/adapters/advcash
-- https://documentation.ixopay.com/adapters/adyen
-- https://documentation.ixopay.com/adapters/adyenpos
-- https://documentation.ixopay.com/adapters/aeropay
-- https://documentation.ixopay.com/adapters/afterpay
-- https://documentation.ixopay.com/adapters/alignet-pci
-- https://documentation.ixopay.com/adapters/alipay
-- https://documentation.ixopay.com/adapters/alipayplus
 - https://documentation.ixopay.com/adapters/amazon
 - https://documentation.ixopay.com/adapters/amazon-payment-services
 - https://documentation.ixopay.com/adapters/amazon-payment-services-pci

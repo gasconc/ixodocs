@@ -13,7 +13,7 @@ tags:
 - credit-card
 source_url: https://documentation.ixopay.com/modules/docs/tokenex/building-the-configuration-object
 portal: tokenex
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

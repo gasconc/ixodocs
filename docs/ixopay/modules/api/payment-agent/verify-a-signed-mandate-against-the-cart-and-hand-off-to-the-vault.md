@@ -15,7 +15,7 @@ tags:
 - authorization
 source_url: https://documentation.ixopay.com/modules/api/payment-agent/verify-a-signed-mandate-against-the-cart-and-hand-off-to-the-vault
 portal: ixopay-modules
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

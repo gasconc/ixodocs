@@ -14,7 +14,7 @@ tags:
 - api
 source_url: https://documentation.ixopay.com/docs/reference/features/customer-profiles
 portal: ixopay-dev
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 
@@ -26,7 +26,7 @@ The customer profiles feature is designed to store and manage customer data and 
 Guide
 For a detailed, step-by-step guide on integrating customer profiles, refer to the [customer profiles guide](https://documentation.ixopay.com/docs/guides/features/customer-profiles "Customer profiles guide") in our guides section.
 IXOPAY platform Full Version
-Customer profiles are an optional feature which is not automatically available for all [IXOPAY platform](https://www.ixopay.com) clients!
+Customer profiles are an optional feature which is not automatically available for all IXOPAY platform clients!
 If you want to get access to all IXOPAY platform features you need to upgrade your plan. Please contact your Customer Success Manager or our sales team at sales@ixopay.com for more information.
 ## Introduction[​](https://documentation.ixopay.com/docs/reference/features/customer-profiles#introduction "Direct link to Introduction")
 The customer profiles API enables you to store various types of customer data, including multiple payment instruments (for multiple connectors), in a unique customer profile. Each customer profile is automatically assigned a `profileGuid` by the system, and a `customerIdentification` is provided by you.
@@ -36,13 +36,6 @@ Typically, using the customer profiles involves the following steps:
   3. **Executing transactions using the customer profile** : A transaction is sent using the `paymentToken` of the selected payment instrument in the customer's profile.
 
 These steps are represented in the following graph:
-1\\.
-2\\.
-3\\.
-Customer
-Create new profile with a transaction call to the desired payment method's connector
-Retrieve profile info with `getProfile` call
-Send transaction with `paymentToken` of the profile's payment instrument
 ```
 graph TD
   C[Customer] -->|1\.| CP("Create new profile with a transaction call to the desired payment method's connector")
@@ -113,7 +106,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261209-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -208,7 +201,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-04 09:02:36",  
+      "createdAt": "2031-12-10 12:30:29",  
 
       "method": "card",  
 
@@ -563,7 +556,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261209-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -652,7 +645,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-04 09:02:36",  
+      "createdAt": "2031-12-10 12:30:29",  
 
       "method": "card",  
 
@@ -935,7 +928,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261209-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -1024,7 +1017,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-04 09:02:36",  
+      "createdAt": "2031-12-10 12:30:29",  
 
       "method": "card",  
 
@@ -1245,8 +1238,7 @@ Content-Type: application/json
 
 }  
 
-```
-```
+``````
 graph TD
   C[Customer] -->|1\.| CP("Create new profile with a transaction call to the desired payment method's connector")
   C[Customer] -->|2\.| RP("Retrieve profile info with <code>getProfile</code> call")
@@ -1307,7 +1299,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261209-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -1396,7 +1388,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-04 09:02:36",  
+      "createdAt": "2031-12-10 12:30:29",  
 
       "method": "card",  
 
@@ -1690,7 +1682,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261209-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -1779,7 +1771,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-04 09:02:36",  
+      "createdAt": "2031-12-10 12:30:29",  
 
       "method": "card",  
 
@@ -2062,7 +2054,7 @@ Content-Type: application/json
 
   "uuid": "d94c0d72f3a36e21f16e",  
 
-  "purchaseId": "20261203-d94c0d72f3a36e21f16e",  
+  "purchaseId": "20261209-d94c0d72f3a36e21f16e",  
 
   "returnType": "FINISHED",  
 
@@ -2151,7 +2143,7 @@ Content-Type: application/json
 
       "_TYPE": "card",  
 
-      "createdAt": "2031-12-04 09:02:36",  
+      "createdAt": "2031-12-10 12:30:29",  
 
       "method": "card",  
 
@@ -2372,4 +2364,5 @@ Content-Type: application/json
 
 }  
 
+```
 ```

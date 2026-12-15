@@ -14,7 +14,7 @@ tags:
 - step-challenge-https-documentation-ixopay-com-modules-docs-payment-agent-integration-agent-developer-guide-step-challenge-direct-link-step-challenge
 source_url: https://documentation.ixopay.com/modules/docs/payment-agent/integration/agent-developer-guide
 portal: ixopay-modules
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

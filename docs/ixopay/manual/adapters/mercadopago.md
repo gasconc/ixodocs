@@ -8,12 +8,13 @@ tags:
 - api
 - json
 - ixopay
+- recurring
 - settlement
 - credit-card
 - reconciliation
 source_url: https://documentation.ixopay.com/manual/adapters/mercadopago
 portal: ixopay-manual
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 
@@ -24,7 +25,8 @@ related: []
 Configure the following parameters for the Connector (see Connector Detail Overview - Mercado Pago - Vault Configuration):
   1. Fill in the mandatory **Access Token**
   2. Fill in the mandatory **Public Key**
-  3. Select the mandatory **Environment** : Live, Sandbox
+  3. Optionally, fill in the **X Platform ID** — the platform ID provided by Mercado Pago, sent as the `x-platform-id` header on the `GET /v1/payment_methods/installments` request used for referenced (recurring) Debit and Preauthorize transactions. If left empty, the connector's default platform ID is used.
+  4. Select the mandatory **Environment** : Live, Sandbox
 
 ![Connector Detail Overview - Mercado Pago - Vault Configuration](https://documentation.ixopay.com/manual/assets/ideal-img/connector-detail-overview-mercado-pago-vault-configuration.97280b1.1280.png)Connector Detail Overview - Mercado Pago - Vault Configuration
 For more information have a look at the adapter-specific API documentation

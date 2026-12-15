@@ -12,7 +12,7 @@ tags:
 - merchant
 source_url: https://documentation.ixopay.com/modules/docs/tokenex/getkountriskresult
 portal: tokenex
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

@@ -15,7 +15,7 @@ tags:
 - expert-settings-migration-settings-https-documentation-ixopay-com-manual-docs-connector-edit-connector-settings-expert-settings-migration-settings-direct-link-expert-settings-migration-settings
 source_url: https://documentation.ixopay.com/manual/docs/connector/edit/connector-settings
 portal: ixopay-manual
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 
@@ -126,6 +126,7 @@ On expiration, some adapters can additionally expire the transaction on the PSP 
 | Copy Description to Chargeback  | Copies the Description of the original transaction to the Chargeback transaction  | Disable, enable  |  
 | Meta-Connector: Re-Route Refunds  | Enabled re-routing of Refunds considering the Routing Rules  | 1  |  
 | Meta-Connector: Re-Route Payouts  | Enabled re-routing of Payouts considering the Routing Rules  | 1  |  
+| Multimethod Connector: Allow zero-amount preauthorize  | Accepts preauthorize requests with amount 0 (e.g. card verification) on multi-method connectors; without this setting they are rejected. Debit with amount 0 is always rejected. Whether the zero-amount authorization succeeds depends on the PSP of the selected payment method  | 1  |  
 | Meta-Connector: ApplePay Decryption Before Routing  | Decrypt Apple Pay token before routing to support card data routing rules  | 1  |  
 | Meta-Connector: GooglePay Decryption Before Routing  | Decrypt Google Pay token before routing to support card data routing rules  | 1  |  
 | Set static description if not already provided  | Sets a static description in case no description is provided in the transaction request  | String  |  

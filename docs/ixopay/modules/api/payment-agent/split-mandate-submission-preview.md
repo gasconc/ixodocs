@@ -14,7 +14,7 @@ tags:
 - gateway
 source_url: https://documentation.ixopay.com/modules/api/payment-agent/split-mandate-submission-preview
 portal: ixopay-modules
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

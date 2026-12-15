@@ -14,7 +14,7 @@ tags:
 - part-agent-integration-https-documentation-ixopay-com-modules-docs-payment-agent-integration-integration-guide-part-agent-integration-direct-link-part-agent-integration
 source_url: https://documentation.ixopay.com/modules/docs/payment-agent/integration/integration-guide
 portal: ixopay-modules
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

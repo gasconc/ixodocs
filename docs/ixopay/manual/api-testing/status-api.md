@@ -11,7 +11,7 @@ tags:
 - merchant
 source_url: https://documentation.ixopay.com/manual/docs/api-testing/status-api
 portal: ixopay-manual
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

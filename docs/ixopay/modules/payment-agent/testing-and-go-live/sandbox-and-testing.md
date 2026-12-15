@@ -14,7 +14,7 @@ tags:
 - json
 source_url: https://documentation.ixopay.com/modules/docs/payment-agent/testing-and-go-live/sandbox-and-testing
 portal: ixopay-modules
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 

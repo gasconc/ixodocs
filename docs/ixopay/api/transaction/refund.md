@@ -14,7 +14,7 @@ tags:
 - psp
 source_url: https://documentation.ixopay.com/api/transaction/refund
 portal: ixopay-dev
-updated: '2026-12-07'
+updated: '2026-12-15'
 related: []
 ---
 
@@ -181,6 +181,13 @@ Decimal amount separated by `.`, maximum of 3 decimals.
 **Possible values:** `<= 11 characters`
 **sellerMerchantExternalId** string
 **Possible values:** `<= 128 characters`
+**extraData** object
+Object containing connector-specific key-value pairs (string-to-string), e.g. the seller's account at the provider. Which keys are supported, and whether any of them are required, depends on the connector; see the adapter documentation (e.g. [Adyen](https://documentation.ixopay.com/adapters/adyen#marketplace-splits)). Connectors that do not use them ignore them.
+**Possible values:** `<= 64`.  
+**Property name:** `<= 64 characters`.  
+**Property value:** `<= 8192 characters`.
+**property name*** string
+**Possible values:** `<= 8192 characters`
 **commissionFee** object
 **amount** string
 Decimal amount separated by `.`, maximum of 3 decimals.
@@ -190,6 +197,13 @@ Decimal amount separated by `.`, maximum of 3 decimals.
 [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) three-letter currency code.
 **Possible values:** Value must match regular expression `^[A-Z]{3}$`
 **Example:**`EUR`
+**extraData** object
+Object containing connector-specific key-value pairs (string-to-string), e.g. the seller's account at the provider. Which keys are supported, and whether any of them are required, depends on the connector; see the adapter documentation (e.g. [Adyen](https://documentation.ixopay.com/adapters/adyen#marketplace-splits)). Connectors that do not use them ignore them.
+**Possible values:** `<= 64`.  
+**Property name:** `<= 64 characters`.  
+**Property value:** `<= 8192 characters`.
+**property name*** string
+**Possible values:** `<= 8192 characters`
   * ]
 **l2l3Data** object
 Level 2 & level 3 data.
@@ -1102,9 +1116,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",  
       "sellerMerchantGuid": "string",  
       "sellerMerchantExternalId": "string",  
+      "extraData": {  
+        "someKey": "someValue"  
+      },  
       "commissionFee": {  
         "amount": "9.99",  
-        "currency": "EUR"  
+        "currency": "EUR",  
+        "extraData": {  
+          "someKey": "someValue"  
+        }  
       }  
     }  
   ],  
@@ -1196,9 +1216,15 @@ Body required
       "currency": "EUR",
       "sellerMerchantGuid": "string",
       "sellerMerchantExternalId": "string",
+      "extraData": {
+        "someKey": "someValue"
+      },
       "commissionFee": {
         "amount": "9.99",
-        "currency": "EUR"
+        "currency": "EUR",
+        "extraData": {
+          "someKey": "someValue"
+        }
       }
     }
   ],
@@ -1753,9 +1779,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",  
       "sellerMerchantGuid": "string",  
       "sellerMerchantExternalId": "string",  
+      "extraData": {  
+        "someKey": "someValue"  
+      },  
       "commissionFee": {  
         "amount": "9.99",  
-        "currency": "EUR"  
+        "currency": "EUR",  
+        "extraData": {  
+          "someKey": "someValue"  
+        }  
       }  
     }  
   ],  
@@ -1836,9 +1868,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",
       "sellerMerchantGuid": "string",
       "sellerMerchantExternalId": "string",
+      "extraData": {
+        "someKey": "someValue"
+      },
       "commissionFee": {
         "amount": "9.99",
-        "currency": "EUR"
+        "currency": "EUR",
+        "extraData": {
+          "someKey": "someValue"
+        }
       }
     }
   ],
@@ -2393,9 +2431,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",  
       "sellerMerchantGuid": "string",  
       "sellerMerchantExternalId": "string",  
+      "extraData": {  
+        "someKey": "someValue"  
+      },  
       "commissionFee": {  
         "amount": "9.99",  
-        "currency": "EUR"  
+        "currency": "EUR",  
+        "extraData": {  
+          "someKey": "someValue"  
+        }  
       }  
     }  
   ],  
@@ -2476,9 +2520,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",
       "sellerMerchantGuid": "string",
       "sellerMerchantExternalId": "string",
+      "extraData": {
+        "someKey": "someValue"
+      },
       "commissionFee": {
         "amount": "9.99",
-        "currency": "EUR"
+        "currency": "EUR",
+        "extraData": {
+          "someKey": "someValue"
+        }
       }
     }
   ],
@@ -3033,9 +3083,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",  
       "sellerMerchantGuid": "string",  
       "sellerMerchantExternalId": "string",  
+      "extraData": {  
+        "someKey": "someValue"  
+      },  
       "commissionFee": {  
         "amount": "9.99",  
-        "currency": "EUR"  
+        "currency": "EUR",  
+        "extraData": {  
+          "someKey": "someValue"  
+        }  
       }  
     }  
   ],  
@@ -3116,9 +3172,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",
       "sellerMerchantGuid": "string",
       "sellerMerchantExternalId": "string",
+      "extraData": {
+        "someKey": "someValue"
+      },
       "commissionFee": {
         "amount": "9.99",
-        "currency": "EUR"
+        "currency": "EUR",
+        "extraData": {
+          "someKey": "someValue"
+        }
       }
     }
   ],
@@ -3673,9 +3735,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",  
       "sellerMerchantGuid": "string",  
       "sellerMerchantExternalId": "string",  
+      "extraData": {  
+        "someKey": "someValue"  
+      },  
       "commissionFee": {  
         "amount": "9.99",  
-        "currency": "EUR"  
+        "currency": "EUR",  
+        "extraData": {  
+          "someKey": "someValue"  
+        }  
       }  
     }  
   ],  
@@ -3756,9 +3824,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",
       "sellerMerchantGuid": "string",
       "sellerMerchantExternalId": "string",
+      "extraData": {
+        "someKey": "someValue"
+      },
       "commissionFee": {
         "amount": "9.99",
-        "currency": "EUR"
+        "currency": "EUR",
+        "extraData": {
+          "someKey": "someValue"
+        }
       }
     }
   ],
@@ -4313,9 +4387,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",  
       "sellerMerchantGuid": "string",  
       "sellerMerchantExternalId": "string",  
+      "extraData": {  
+        "someKey": "someValue"  
+      },  
       "commissionFee": {  
         "amount": "9.99",  
-        "currency": "EUR"  
+        "currency": "EUR",  
+        "extraData": {  
+          "someKey": "someValue"  
+        }  
       }  
     }  
   ],  
@@ -4396,9 +4476,15 @@ curl -L 'https://gateway.ixopay.com/api/v3/transaction/:apiKey/refund' \
       "currency": "EUR",
       "sellerMerchantGuid": "string",
       "sellerMerchantExternalId": "string",
+      "extraData": {
+        "someKey": "someValue"
+      },
       "commissionFee": {
         "amount": "9.99",
-        "currency": "EUR"
+        "currency": "EUR",
+        "extraData": {
+          "someKey": "someValue"
+        }
       }
     }
   ],
